@@ -7,7 +7,7 @@
 hypernull2(x, n = 100, n_cores = 1)
 }
 \arguments{
-\item{x}{A hypermod_results object made by the \code{hypermod()} function.}
+\item{x}{A hypermod object made by the \code{hypermod()} function.}
 
 \item{n}{Number of randomization included in the null model.}
 
@@ -15,7 +15,7 @@ hypernull2(x, n = 100, n_cores = 1)
 (using doSNOW package).}
 }
 \value{
-A named list containing:
+A \code{hypernull} object, which is a named list containing:
 \itemize{
 \item \code{baseline}: a vector with baseline congruence values for each
 randomization.
