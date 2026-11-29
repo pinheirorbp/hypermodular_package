@@ -6,7 +6,7 @@
 #' congruence exceeds that expected from bipartite module sizes (Pinheiro et al.
 #' 2026).
 #'
-#' @param x A hypermod_results object made by the `hypermod()` function.
+#' @param x A hypermod object made by the `hypermod()` function.
 #' @param n Number of randomization included in the null model.
 #' @param n_cores Number of cores used in parallel computing
 #'  (using doSNOW package).
@@ -26,8 +26,8 @@ hypernull2 <- function(x,
                        n = 100,
                        n_cores = 1
 ) {
-  if (!inherits(x, "hypermod_results")) {
-    stop("This is no hypermod_results object! ",
+  if (!inherits(x, "hypermod")) {
+    stop("This is no hypermod object! ",
          "Please use the function hypermod to create one.",
          call. = FALSE)
   }

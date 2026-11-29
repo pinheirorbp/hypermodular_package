@@ -5,10 +5,11 @@
 #' observed congruence exceeds random expectations given the existing
 #' hypermodular configuration (Pinheiro et al. 2026).
 #'
-#' @param x A hypermod_results object made by the `hypermod()` function.
-#' @param n Number of randomization included in the null model.
+#' @param x A hypermod object made by the `hypermod()` function.
+#' @param n Number of randomizations included in the null model.
+#'  Defaults to `1000`.
 #' @param n_cores Number of cores used in parallel computing
-#'  (using doSNOW package).
+#'  (using doSNOW package). Defaults to `1`
 #'
 #' @return A `hypernull` object, which is a named list containing:
 #'  * `baseline`: a vector with baseline congruence values for each
@@ -25,8 +26,8 @@ hypernull1 <- function(x,
                        n = 1000,
                        n_cores = 1
 ) {
-  if (!inherits(x, "hypermod_results")) {
-    stop("This is no hypermod_results object! ",
+  if (!inherits(x, "hypermod")) {
+    stop("This is no hypermod object! ",
          "Please use the function hypermod to create one.",
          call. = FALSE)
   }

@@ -68,7 +68,7 @@ hyper_q <- function(x,
   # hypermodularity BN (B-C)
   hq_bc <- .calculate_hyper_q(bn_bc, hmod_b_ab, hmod_c)
 
-  # overall hipermodularity (hyperQ)
+  # overall hypermodularity (hyperQ)
   hq <- mean(c(hq_ab, hq_bc))
 
   c(hyper_q = hq,
@@ -79,7 +79,10 @@ hyper_q <- function(x,
 
 #' Helper function to calculate hypermodularity
 #' @noRd
-.calculate_hyper_q <- function(net, hmod_rows, hmod_cols) {
+.calculate_hyper_q <- function(net,
+                               hmod_rows,
+                               hmod_cols
+) {
   # relative weights
   relative <- net / sum(net)
 
