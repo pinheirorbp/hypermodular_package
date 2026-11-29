@@ -202,8 +202,6 @@ make_trinet <- function(bn_ab,
                  c_details),
          call. = FALSE)
   }
-
-  net
 }
 
 

@@ -6,7 +6,7 @@
 #' networks that maximizes the adjusted congruence. For a full description of
 #' the algorithm, see Pinheiro et al. (2026).
 #'
-#' Generates a `hypermod_results` object that can be used in the null model
+#' Generates a `hypermod` object that can be used in the null model
 #' and plots of the `hypermodular` package.
 #'
 #' @param x A trinet object made by the `make_trinet()` function.
@@ -22,7 +22,7 @@
 #' @param report A Boolean that determines whether a report of the data will
 #'   be shown. Defaults to `TRUE`.
 #'
-#' @return A `hypermod_results` object, which is a named list containing:
+#' @return A `hypermod` object, which is a named list containing:
 #'  * `final`: final congruence values for baseline, realized and adjusted.
 #'  * `metrics`: a matrix that keeps track of all congruence values until the
 #'    algorithm ends.
@@ -133,7 +133,7 @@ hypermod <- function(x,
             "adjusted: ", round(metrics[nrow(metrics), 3], digits = 3), "\n",
             " -------------------- \n",
             "Iterations: ", nrow(metrics) - 1, "\n",
-            "Number of hypermodules: ", length(unique(as.numeric(current_corresp)[as.numeric(current_corresp) > 0])),
+            "Number of hypermodules: ", length(unique(as.numeric(current_corresp)[as.numeric(current_corresp) > 0])), "\n",
             " -------------------- \n",
             "Overall hyperQ: ", round(hq["hyper_q"], digits = 3), "\n",
             "Component hyperQ for (A-B): ", round(hq["hyper_q_ab"], digits = 3), "\n",
@@ -149,7 +149,7 @@ hypermod <- function(x,
                                 temp = temp,
                                 max_steps = max_steps,
                                 steps_stop = steps_stop))
-  class(out) <- "hypermod_results"
+  class(out) <- "hypermod"
   out
 }
 

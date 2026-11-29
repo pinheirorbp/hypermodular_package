@@ -33,7 +33,7 @@ Defaults to \code{5000}.}
 be shown. Defaults to \code{TRUE}.}
 }
 \value{
-A hypermod_results object, which is a named list containing:
+A \code{hypermod} object, which is a named list containing:
 \itemize{
 \item \code{final}: final congruence values for baseline, realized and adjusted.
 \item \code{metrics}: a matrix that keeps track of all congruence values until the
@@ -54,7 +54,7 @@ networks that maximizes the adjusted congruence. For a full description of
 the algorithm, see Pinheiro et al. (2026).
 }
 \details{
-Generates a \code{hypermod_results} object that can be used in the null model
+Generates a \code{hypermod} object that can be used in the null model
 and plots of the \code{hypermodular} package.
 }
 \references{

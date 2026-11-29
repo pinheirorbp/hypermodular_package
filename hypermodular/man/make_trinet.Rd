@@ -39,7 +39,7 @@ of bipartite network B-C.}
 be shown. Defaults to \code{TRUE}.}
 }
 \value{
-A trinet object, which is a named list containing:
+A \code{trinet} object, which is a named list containing:
 \itemize{
 \item \code{bn_ab}: The input interaction matrix for network (A-B).
 \item \code{bn_bc}: The input interaction matrix for network (B-C).
@@ -53,7 +53,7 @@ labels of the shared connector species.
 }
 \description{
 Combines two Bipartite Networks (A-B) and (B-C) matrices with their
-respective modules into a standardized \code{"trinet"} S3 object
+respective modules into a standardized \code{trinet} S3 object
 to be used by the other functions of the \code{hypermodular} package.
 }
 \details{

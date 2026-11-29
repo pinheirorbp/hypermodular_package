@@ -3,8 +3,8 @@ Package: hypermodular
 Title: Tools for Hypermodularity Analysis in Tripartite Networks
 Version: 1.0.0
 Authors@R: c(
-    person("Rafael", "Pinheiro", , "rafael-bpp@hotmail.com", role = c("aut", "cre")),
-    person("Leticia", "Brito", , "leticia-sbrito@hotmail.com", role = "aut"),
+    person("Rafael", "Pinheiro", email = "rafael-bpp@hotmail.com", role = c("cre", "aut")),
+    person("Leticia", "Brito", email = "leticia-sbrito@hotmail.com", role = "aut"),
     person("Carsten", "Dormann", role = "aut"),
     person("Guadalupe", "Peralta", role = "aut"),
     person("Luciano", "Cagnolo", role = "aut"),
@@ -15,8 +15,10 @@ Description: Hypermodules are cohesive groups of species emerging from
     package implements the HyperMod algorithm to detect hypermodules and
     null models for comparisons. It also provides functions for plotting
     tripartite networks with highlighted hypermodules.
+Depends: R (>= 3.5.0)
 License: GPL (>= 3)
 Imports:
+    bipartite,
     doSNOW,
     foreach,
     parallel,

@@ -83,7 +83,7 @@
 \alias{dataset_39_bc}
 \alias{dataset_40_ab}
 \alias{dataset_40_bc}
-\title{Bipartite Networks Datasets}
+\title{Tripartite Datasets}
 \format{
 A single object containing 40 paired bipartite interaction matrices
 (\code{dataset_01_ab} / \code{dataset_01_bc} through \code{dataset_40_ab} / \code{dataset_40_bc}) of class \code{matrix}/\code{array}:
@@ -534,8 +534,8 @@ A single object containing 40 paired bipartite interaction matrices
 \description{
 A concatenated collection of 40 empirical tripartite ecological networks
 ("A–B–C"), each represented by two bipartite interaction matrices:
-\code{dataset_NN_ab} (interactions between partition A and partition B) and
-\code{dataset_NN_bc} (interactions between partition B and partition C).
+\code{dataset_NN_ab} (interactions between node sets A and B) and
+\code{dataset_NN_bc} (interactions between node set B and C).
 }
 \details{
 For each tripartite network \code{NN} (\code{01}–\code{40}), \code{dataset_NN_ab}
