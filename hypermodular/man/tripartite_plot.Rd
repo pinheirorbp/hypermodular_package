@@ -38,9 +38,9 @@ tripartite_plot(
 )
 }
 \arguments{
-\item{x}{A hypermod object made by the \code{hypermod()} function.}
+\item{x}{A hypermod object made by the \code{\link{hypermod}} function.}
 
-\item{sort_by}{Passed to \code{\link[bipartite:sortmatrix]{bipartite::sortmatrix()}}: \code{"weights"} (weighted
+\item{sort_by}{Passed to \code{\link[bipartite]{sortmatrix}}: \code{"weights"} (weighted
 marginal totals) or \code{"degrees"} (binary marginal totals).
 Defaults to \code{"weights"}.}
 

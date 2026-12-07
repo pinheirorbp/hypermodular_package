@@ -18,7 +18,7 @@
 #' `top_sep_rect` is ignored. Otherwise, `bottom_sep_rect` is computed from
 #' `top_sep_rect`.
 #'
-#' @param x A hypermod object made by the `hypermod()` function.
+#' @param x A hypermod object made by the \code{\link{hypermod}} function.
 #' @param bipartite_network A string, `"ab"` or `"bc"`, indicating which
 #'  bipartite network will be plotted. Defaults to `"ab"`.
 #' @param sort_by Passed to \code{\link[bipartite]{sortmatrix}}: `"weights"` (weighted
@@ -29,7 +29,7 @@
 #'  (`FALSE`). Defaults to `TRUE`.
 #' @param modified_lwd A matrix with the same dimensions and the same order of
 #'  rows and columns as the network being plotted in the `trinet` object (see
-#'  `make_trinet()`). It replaces the interaction weights when drawing the
+#'  \code{\link{make_trinet}}). It replaces the interaction weights when drawing the
 #'  lines (only interactions greater than zero are drawn). Defaults to `NULL`,
 #'  which uses the weights of the network itself.
 #' @param lwd_factor Numeric scalar by which line widths are multiplied.
@@ -74,7 +74,7 @@
 #'  * `modules`: a list of two data frames, `ab` and `bc`, with the original
 #'    module labels (`old`) and the letter codes shown in the plot (`new`).
 #'
-#' @seealso [tripartite_plot()]
+#' @seealso \code{\link{tipartite_plot}}
 #'
 #' @export
 bipartite_plot <- function(x,

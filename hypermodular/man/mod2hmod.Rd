@@ -20,26 +20,14 @@ the \code{mod_corresp}. Values must be "row" or "col".}
 \value{
 A numeric vector \code{hmod}, which corresponds to hypermodule labels for
 the species of the given node set.
+
+mod2hmod(
+mod = rep(c("AB_mod1", "AB_mod2", "AB_mod3"), each = 3),
+side = "row",
+mod_corresp = mod_corresp
+)
 }
 \description{
 Assigns hypermodule labels for species of a node set
 using a correspondence matrix (modules x hypermodules).
-}
-\examples{
-mod_corresp <- matrix(
-  c(1, 0, 0, 2, 0, 2),
-  nrow = 3,
-  byrow = TRUE,
-  dimnames = list(
-    c("AB_mod1", "AB_mod2", "AB_mod3"),
-    c("BC_mod1", "BC_mod2")
-  )
-)
-
-mod2hmod(
-  mod = rep(c("AB_mod1", "AB_mod2", "AB_mod3"), each = 3),
-  side = "row",
-  mod_corresp = mod_corresp
-)
-
 }

@@ -4,14 +4,13 @@
 #' module congruence.
 #'
 #' Can be applied to null model 1 and/or to null model 2.
-#' Null model objects, `hypernull`, are produced by `hypernull1()` and
-#' `hypernull2()` functions.
+#' Null model objects, `hypernull`, are produced by \code{\link{hypernull1}} and \code{\link{hypernull2}} functions.
 #'
-#' @param x A `hypermod` object made by the `hypermod()` function, which
+#' @param x A `hypermod` object made by the \code{\link{hypermod}} function, which
 #'  contains the observed value of module congruence.
-#' @param null1 A `hypernull` object produced by the `hypernull1()` function.
+#' @param null1 A `hypernull` object produced by the \code{\link{hypernull1}} function.
 #'  Defaults to `NULL`.
-#' @param null2 A `hypernull` object produced by the `hypernull2()` function.
+#' @param null2 A `hypernull` object produced by the \code{\link{hypernull2}} function.
 #'  Defaults to `NULL`.
 #' @param prob Upper quantile of the null distributions, shown as the right end
 #'  of the bars. Defaults to `0.95`.

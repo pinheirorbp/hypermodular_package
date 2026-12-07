@@ -9,7 +9,7 @@ prep4plot(x, sort_by = "weights")
 \arguments{
 \item{x}{A trinet object made by the \code{make_trinet()} function.}
 
-\item{sort_by}{Passed to \code{\link[bipartite:sortmatrix]{bipartite::sortmatrix()}}: \code{"weights"} (weighted
+\item{sort_by}{Passed to \code{\link[bipartite]{sortmatrix}}: \code{"weights"} (weighted
 marginal totals) or \code{"degrees"} (binary marginal totals).
 Defaults to \code{"weights"}.}
 }
@@ -25,7 +25,7 @@ column names are species codes.
 \item \code{mod_a}, \code{mod_b}: named vectors with the module label of each species
 of A and B, in sorted order.
 \item \code{order_a}, \code{order_b}: order in which the species of A and B were
-arranged by \code{\link[bipartite:sortmatrix]{bipartite::sortmatrix()}}.
+arranged by \code{\link[bipartite]{sortmatrix}}.
 }
 \item \code{bc}: the (B-C) network, with the same elements as \code{ab} but with \code{mod_b},
 \code{mod_c}, \code{order_b} and \code{order_c}. The matrix is transposed relative to

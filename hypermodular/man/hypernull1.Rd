@@ -7,13 +7,13 @@
 hypernull1(x, n = 1000, n_cores = 1)
 }
 \arguments{
-\item{x}{A hypermod object made by the \code{hypermod()} function.}
+\item{x}{A hypermod object made by the \code{\link{hypermod}} function.}
 
 \item{n}{Number of randomizations included in the null model.
 Defaults to \code{1000}.}
 
 \item{n_cores}{Number of cores used in parallel computing
-(using doSNOW package). Defaults to \code{1}}
+(using doSNOW and foreach packages). Defaults to \code{1}}
 }
 \value{
 A \code{hypernull} object, which is a named list containing:

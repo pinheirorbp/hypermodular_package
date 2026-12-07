@@ -6,10 +6,10 @@
 #' congruence exceeds that expected from bipartite module sizes (Pinheiro et al.
 #' 2026).
 #'
-#' @param x A hypermod object made by the `hypermod()` function.
+#' @param x A hypermod object made by the \code{\link{hypermod}} function.
 #' @param n Number of randomization included in the null model.
 #' @param n_cores Number of cores used in parallel computing
-#'  (using doSNOW package).
+#'  (using doSNOW and foreach packages).
 #'
 #' @return A `hypernull` object, which is a named list containing:
 #'  * `baseline`: a vector with baseline congruence values for each

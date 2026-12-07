@@ -14,7 +14,7 @@ hypermod(
 )
 }
 \arguments{
-\item{x}{A trinet object made by the \code{make_trinet()} function.}
+\item{x}{A trinet object made by the \code{\link{make_trinet}} function.}
 
 \item{lambda}{Numeric scalar between 0 and 1 giving the cooling factor by
 which the temperature is multiplied at each iteration. Defaults to \code{0.9995}.}

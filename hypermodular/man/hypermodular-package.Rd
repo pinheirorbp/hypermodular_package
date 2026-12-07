@@ -10,6 +10,7 @@ Hypermodules are cohesive groups of species emerging from congruent modules acro
 }
 \section{What hypermodular is about}{
 
+This package implements the HyperMod algorithm to detect hypermodules and null models for comparisons. It also provides functions for plotting tripartite networks with highlighted hypermodules.
 Hypermodules are cohesive groups of species emerging from congruent modules across two interconnected bipartite networks. HyperMod uses simulated annealing to find the correspondence between modules in the two bipartite networks that maximizes the adjusted congruence. For a full description of the algorithm, see Pinheiro et al. (2026).
 }
 
@@ -17,28 +18,31 @@ Hypermodules are cohesive groups of species emerging from congruent modules acro
 
 The input to hypermodular are two bipartite networks. The level that is common to both \strong{must} be the rows. For example, if you want to connect a plant-pollinator to a plant-herbivore network, the plant species must be in the rows of both matrices.
 
-Next, you must identify the modules in each of these two bipartite networks, e.g. using expert opinion, magic or bipartite (e.g. using \code{\link[bipartite]{DIRT_LPA_wb_plus}}).
+Note that when a tripartite networks with three trophic levels is analyzed, in the bipartite network (A-B) the higher trophic level will be in the rows (node set B) but in the bipartite network (B-C) the higher trophic level will be in the columns (node set C).
+
+Next, you must identify the modules in each of these two bipartite networks, e.g. using expert opinion, magic or an appropriate algorithm (e.g. \code{\link[bipartite]{DIRT_LPA_wb_plus}} from the bipartite package).
 }
 
 \section{Typical workflow}{
 
 \enumerate{
-\item Load your two bipartite networks.
-\item Identify modules for each of those (e.g. using \code{\link[bipartite]{DIRT_LPA_wb_plus}}) or by assigning a module to each species).
+\item Load your two bipartite networks as interaction matrices.
+\item Identify modules for each of those (e.g. using \code{\link[bipartite]{DIRT_LPA_wb_plus}}). Each species must be assigned to a module.
 \item Use \code{\link{make_trinet}} with
-(i) the two interaction matrices (ba to go to bottom, and bc going to top), with connected layer (b) being the rows of both matrices;
+(i) the two interaction matrices (for plots: ab for bottom, and bc to top), with connected node set (b) being the rows of both matrices;
 (ii) four vectors assigning species to bipartite modules:
-mod_ba_b: number or name of module for each row of matrix ba;
-mod_ba_a: number or name of module for each column of matrix ba;
-mod_bc_b: number or name of module for each row of matrix bc;
-mod_bc_c: number or name of module for each column of matrix bc;
-This carries out sanity checks and yields a named list used by the next step. In addition to the above input it also identifies the connectors common to both networks.
-\item Use \code{\link{hypermod}} on the trinet-object. This identifies the hypermodules, and their correspondence between them and the bipartite input. The result object stores the information required for plotting and indices describing adjusted congruence, i.e. proportion of connectors in the same hypermodule, corrected for expected overlap given hypermodule sizes; and hyper-q, i.e. proportional to the interactions in hypermodules.
-\item You can plot the resulting trinet using tripartite_plot (as well as the bipartite_plot for each of the contributing networks). Also, you can compare the result to two null models. Null model 1 randomises/shuffles the hypermodule labels of the connector species (but not the other trophic level) and computes the new "null" congruence. Null model 2 shuffles the labels of the \emph{bipartite} networks of the connector species, then re-applies the hypermod algorithm to each and computes the new "null" congruences.
-Null model 1 (\code{\link{hypernull1}}) tests whether the observed congruence would emerge randomly from distributing the \eqn{k} connectors over the \eqn{m} hypermodules of size \eqn{s_m}. The mean of null model 1 is the "baseline" of hypermodule congruence. Observed minus baseline gives adjusted congruence, and the distribution of null model 1 tests whether this adjusted congruence is significantly different from 0.
+mod_ab_b: number or name of module for each row of the matrix representing bipartite network (A-B);
+mod_ab_a: number or name of module for each column of the matrix representing bipartite network (A-B);
+mod_bc_b: number or name of module for each row of the matrix representing bipartite network (B-C);
+mod_bc_c: number or name of module for each column of the matrix representing bipartite network (B-C);
+This carries out sanity checks and yields a named list used by the next step. In addition to the above input it also identifies the connector species (species common to both networks).
+\item Use \code{\link{hypermod}} on the trinet-object. HyperMod uses simulated annealing to find the correspondence between modules in the two bipartite networks that maximizes the adjusted congruence and, thus, identifies the hypermodules. The result object stores the indices describing module congruence for the detected hypermodular configuration (baseline, realized and adjusted congruences; and hyperQ) and the files necessary for null model analyses and plotting.
+For more information on how module congruence metrics are calculated see \code{\link{mod_congruence}} and for hyperQ see \code{\link{hyper_q}}.
+\item You can use the hypermodular package to generate two different null models for adjusted congruence. Null model 1 randomises/shuffles the hypermodule labels of the connector species (but not the other trophic level) and computes the new "null" congruence. Null model 2 shuffles the labels of the \emph{bipartite} modules of the connector species, then re-applies the hypermod algorithm to compute the "null" congruences.
+Null model 1 (\code{\link{hypernull1}}) tests whether the observed congruence would emerge randomly from distributing the \eqn{k} connectors over the \eqn{m} hypermodules of size \eqn{s_m}. The mean realized congruence of null model 1 is the observed baseline congruence. Realized minus baseline gives adjusted congruence, and the distribution of null model 1 tests whether this adjusted congruence is significantly different from 0.
 Null model 2 (\code{\link{hypernull2}}) tests whether the size of the bipartite module yields the observed congruence (see function and paper for details of this more complex step).
-A potential null model 3 could test whether the input bipartite modules affect hypermodularity. This could be implemented as randomisation of bipartite modularity for both networks and all species. This is not implemented in hypermodular, meaning we assume the bipartite modularity to be identified without error.
 Use \code{\link{plot_null}} to visualise the outcome of the null models.
+5. You can plot the tripartite network highlighting the detected hypermodules using the function (\code{\link{tripartite_plot}}). This function is highly customizable, check the documentation for the arguments. The \code{\link{bipartite_plot}} can also be used to plot each bipartite network.
 }
 }
 

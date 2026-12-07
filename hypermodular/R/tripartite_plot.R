@@ -20,8 +20,8 @@
 #' top rows is computed from `inter_sep_rect` so that all boxes have the same
 #' width, and `bottom_sep_rect` and `top_sep_rect` are ignored.
 #'
-#' @param x A hypermod object made by the `hypermod()` function.
-#' @param sort_by Passed to [bipartite::sortmatrix()]: `"weights"` (weighted
+#' @param x A hypermod object made by the \code{\link{hypermod}} function.
+#' @param sort_by Passed to \code{\link[bipartite]{sortmatrix}}: `"weights"` (weighted
 #'  marginal totals) or `"degrees"` (binary marginal totals).
 #'  Defaults to `"weights"`.
 #' @param interface_order A string, `"ab"` or `"bc"`, indicating which

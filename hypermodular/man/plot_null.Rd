@@ -17,13 +17,13 @@ plot_null(
 )
 }
 \arguments{
-\item{x}{A \code{hypermod} object made by the \code{hypermod()} function, which
+\item{x}{A \code{hypermod} object made by the \code{\link{hypermod}} function, which
 contains the observed value of module congruence.}
 
-\item{null1}{A \code{hypernull} object produced by the \code{hypernull1()} function.
+\item{null1}{A \code{hypernull} object produced by the \code{\link{hypernull1}} function.
 Defaults to \code{NULL}.}
 
-\item{null2}{A \code{hypernull} object produced by the \code{hypernull2()} function.
+\item{null2}{A \code{hypernull} object produced by the \code{\link{hypernull2}} function.
 Defaults to \code{NULL}.}
 
 \item{prob}{Upper quantile of the null distributions, shown as the right end
@@ -51,6 +51,5 @@ module congruence.
 }
 \details{
 Can be applied to null model 1 and/or to null model 2.
-Null model objects, \code{hypernull}, are produced by \code{hypernull1()} and
-\code{hypernull2()} functions.
+Null model objects, \code{hypernull}, are produced by \code{\link{hypernull1}} and \code{\link{hypernull2}} functions.
 }

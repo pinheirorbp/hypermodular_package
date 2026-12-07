@@ -30,7 +30,7 @@ bipartite_plot(
 )
 }
 \arguments{
-\item{x}{A hypermod object made by the \code{hypermod()} function.}
+\item{x}{A hypermod object made by the \code{\link{hypermod}} function.}
 
 \item{bipartite_network}{A string, \code{"ab"} or \code{"bc"}, indicating which
 bipartite network will be plotted. Defaults to \code{"ab"}.}
@@ -45,7 +45,7 @@ width (\code{TRUE}) or a width proportional to the interaction weight
 
 \item{modified_lwd}{A matrix with the same dimensions and the same order of
 rows and columns as the network being plotted in the \code{trinet} object (see
-\code{make_trinet()}). It replaces the interaction weights when drawing the
+\code{\link{make_trinet}}). It replaces the interaction weights when drawing the
 lines (only interactions greater than zero are drawn). Defaults to \code{NULL},
 which uses the weights of the network itself.}
 
@@ -131,5 +131,5 @@ row is computed from it so that boxes of both rows have the same width, and
 \code{top_sep_rect}.
 }
 \seealso{
-\code{\link[=tripartite_plot]{tripartite_plot()}}
+\code{\link{tipartite_plot}}
 }

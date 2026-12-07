@@ -9,7 +9,7 @@
 #' Generates a `hypermod` object that can be used in the null model
 #' and plots of the `hypermodular` package.
 #'
-#' @param x A trinet object made by the `make_trinet()` function.
+#' @param x A trinet object made by the \code{\link{make_trinet}} function.
 #' @param lambda Numeric scalar between 0 and 1 giving the cooling factor by
 #'  which the temperature is multiplied at each iteration. Defaults to `0.9995`.
 #' @param temp Numeric scalar corresponding to the initial temperature.

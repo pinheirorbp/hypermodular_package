@@ -38,15 +38,6 @@ matching hypermodule labels.
 Adjusted congruence is the difference between realized and baseline
 congruence.
 }
-\examples{
-hmod_ab <- c("hmod1", "hmod1", "hmod2", "hmod3", "hmod2", "hmod3")
-hmod_bc <- c("hmod1", "hmod1", "hmod2", "hmod1", "hmod2", "hmod3")
-
-congr <- mod_congruence(hmod_ab, hmod_bc)
-
-congr["baseline"]
-
-}
 \references{
 Pinheiro RBP, Peralta G, Lewinsohn TM, Cagnolo L. 2026 The hypermodular structure of tripartite ecological networks. Proc. R. Soc. B 293 : 20261348. \doi{10.1098/rspb.2026.1348}
 }

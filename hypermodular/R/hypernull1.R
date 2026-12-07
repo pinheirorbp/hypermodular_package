@@ -5,11 +5,11 @@
 #' observed congruence exceeds random expectations given the existing
 #' hypermodular configuration (Pinheiro et al. 2026).
 #'
-#' @param x A hypermod object made by the `hypermod()` function.
+#' @param x A hypermod object made by the \code{\link{hypermod}} function.
 #' @param n Number of randomizations included in the null model.
 #'  Defaults to `1000`.
-#' @param n_cores Number of cores used in parallel computing
-#'  (using doSNOW package). Defaults to `1`
+#' @param n_cores Number of cores used in parallel computing 
+#'  (using doSNOW and foreach packages). Defaults to `1`
 #'
 #' @return A `hypernull` object, which is a named list containing:
 #'  * `baseline`: a vector with baseline congruence values for each

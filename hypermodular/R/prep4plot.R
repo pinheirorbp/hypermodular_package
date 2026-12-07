@@ -5,7 +5,7 @@
 #' tripartite_plot() functions can draw them.
 #'
 #' @param x A trinet object made by the `make_trinet()` function.
-#' @param sort_by Passed to [bipartite::sortmatrix()]: `"weights"` (weighted
+#' @param sort_by Passed to \code{\link[bipartite]{sortmatrix}}: `"weights"` (weighted
 #' marginal totals) or `"degrees"` (binary marginal totals).
 #' Defaults to `"weights"`.
 #'
@@ -18,7 +18,7 @@
 #'    * `mod_a`, `mod_b`: named vectors with the module label of each species
 #'      of A and B, in sorted order.
 #'    * `order_a`, `order_b`: order in which the species of A and B were
-#'      arranged by [bipartite::sortmatrix()].
+#'      arranged by \code{\link[bipartite]{sortmatrix}}.
 #'  * `bc`: the (B-C) network, with the same elements as `ab` but with `mod_b`,
 #'    `mod_c`, `order_b` and `order_c`. The matrix is transposed relative to
 #'    `x$bn_bc`: C is on rows and B is on columns.

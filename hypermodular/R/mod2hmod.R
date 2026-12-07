@@ -14,17 +14,6 @@
 #' @return A numeric vector `hmod`, which corresponds to hypermodule labels for
 #'  the species of the given node set.
 #'
-#' @examples
-#' mod_corresp <- matrix(
-#'   c(1, 0, 0, 2, 0, 2),
-#'   nrow = 3,
-#'   byrow = TRUE,
-#'   dimnames = list(
-#'     c("AB_mod1", "AB_mod2", "AB_mod3"),
-#'     c("BC_mod1", "BC_mod2")
-#'   )
-#' )
-#'
 #' mod2hmod(
 #'   mod = rep(c("AB_mod1", "AB_mod2", "AB_mod3"), each = 3),
 #'   side = "row",
