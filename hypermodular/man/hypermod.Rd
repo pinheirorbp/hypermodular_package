@@ -40,7 +40,7 @@ A \code{hypermod} object, which is a named list containing:
 algorithm ends.
 \item \code{hyper_q}: a named numeric vector with the hypermodularity of the final
 module correspondence (\code{hyper_q}, \code{hyper_q_ab} and \code{hyper_q_bc}; see
-\code{\link[=hyper_q]{hyper_q()}}).
+\code{\link{hyper_q}}).
 \item \code{mod_corresp}: the final module correspondence matrix.
 \item \code{trinet}: the same trinet object input.
 \item \code{parameters}: named list with the parameter applied in the analysis.

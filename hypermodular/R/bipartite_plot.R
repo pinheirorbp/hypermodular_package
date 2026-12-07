@@ -2,7 +2,7 @@
 #'
 #' Draws one of the two bipartite networks of a `hypermod` object, (A-B) or
 #' (B-C), as two rows of boxes connected by lines. Species are sorted by module
-#' (see [bipartite::sortmatrix()]) and both species and modules are replaced
+#' (see \code{\link[bipartite]{sortmatrix}}) and both species and modules are replaced
 #' with short codes: integers for species and capital letters for modules.
 #'
 #' Node set B is on the top row of network (A-B), and node set C is on the top
@@ -21,7 +21,7 @@
 #' @param x A hypermod object made by the `hypermod()` function.
 #' @param bipartite_network A string, `"ab"` or `"bc"`, indicating which
 #'  bipartite network will be plotted. Defaults to `"ab"`.
-#' @param sort_by Passed to [bipartite::sortmatrix()]: `"weights"` (weighted
+#' @param sort_by Passed to \code{\link[bipartite]{sortmatrix}}: `"weights"` (weighted
 #'  marginal totals) or `"degrees"` (binary marginal totals).
 #'  Defaults to `"weights"`.
 #' @param binary A Boolean that determines whether all lines have the same
@@ -62,7 +62,7 @@
 #' @param text_color_sp_top Color of the species codes of the top row.
 #'  Defaults to `"black"`.
 #' @param text_font_sp_bot Font of the species codes of the bottom row (see
-#'  the `font` argument of [graphics::text()]). Defaults to `3` (italic).
+#'  the `font` argument of \code{\link[graphics]{text}}. Defaults to `3` (italic).
 #' @param text_font_sp_top Font of the species codes of the top row.
 #'  Defaults to `2` (bold).
 #' @param report A Boolean that determines whether the tables of species and

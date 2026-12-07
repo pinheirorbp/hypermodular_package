@@ -35,7 +35,7 @@ bipartite_plot(
 \item{bipartite_network}{A string, \code{"ab"} or \code{"bc"}, indicating which
 bipartite network will be plotted. Defaults to \code{"ab"}.}
 
-\item{sort_by}{Passed to \code{\link[bipartite:sortmatrix]{bipartite::sortmatrix()}}: \code{"weights"} (weighted
+\item{sort_by}{Passed to \code{\link[bipartite]{sortmatrix}}: \code{"weights"} (weighted
 marginal totals) or \code{"degrees"} (binary marginal totals).
 Defaults to \code{"weights"}.}
 
@@ -93,7 +93,7 @@ Defaults to \code{"black"}.}
 Defaults to \code{"black"}.}
 
 \item{text_font_sp_bot}{Font of the species codes of the bottom row (see
-the \code{font} argument of \code{\link[graphics:text]{graphics::text()}}). Defaults to \code{3} (italic).}
+the \code{font} argument of \code{\link[graphics]{text}}. Defaults to \code{3} (italic).}
 
 \item{text_font_sp_top}{Font of the species codes of the top row.
 Defaults to \code{2} (bold).}
@@ -113,7 +113,7 @@ module labels (\code{old}) and the letter codes shown in the plot (\code{new}).
 \description{
 Draws one of the two bipartite networks of a \code{hypermod} object, (A-B) or
 (B-C), as two rows of boxes connected by lines. Species are sorted by module
-(see \code{\link[bipartite:sortmatrix]{bipartite::sortmatrix()}}) and both species and modules are replaced
+(see \code{\link[bipartite]{sortmatrix}}) and both species and modules are replaced
 with short codes: integers for species and capital letters for modules.
 }
 \details{

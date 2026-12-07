@@ -28,7 +28,7 @@
 #'    algorithm ends.
 #'  * `hyper_q`: a named numeric vector with the hypermodularity of the final
 #'    module correspondence (`hyper_q`, `hyper_q_ab` and `hyper_q_bc`; see
-#'    [hyper_q()]).
+#'    \code{\link{hyper_q}}).
 #'  * `mod_corresp`: the final module correspondence matrix.
 #'  * `trinet`: the same trinet object input.
 #'  * `parameters`: named list with the parameter applied in the analysis.

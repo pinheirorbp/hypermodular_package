@@ -169,5 +169,5 @@ top rows is computed from \code{inter_sep_rect} so that all boxes have the same
 width, and \code{bottom_sep_rect} and \code{top_sep_rect} are ignored.
 }
 \seealso{
-\code{\link[=bipartite_plot]{bipartite_plot()}}
+\code{\link{bipartite_plot}}
 }
