@@ -131,5 +131,5 @@ row is computed from it so that boxes of both rows have the same width, and
 \code{top_sep_rect}.
 }
 \seealso{
-\code{\link{tipartite_plot}}
+\code{\link{tripartite_plot}}
 }

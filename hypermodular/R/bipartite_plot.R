@@ -74,7 +74,7 @@
 #'  * `modules`: a list of two data frames, `ab` and `bc`, with the original
 #'    module labels (`old`) and the letter codes shown in the plot (`new`).
 #'
-#' @seealso \code{\link{tipartite_plot}}
+#' @seealso \code{\link{tripartite_plot}}
 #'
 #' @export
 bipartite_plot <- function(x,
