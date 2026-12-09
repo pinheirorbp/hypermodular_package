@@ -35,5 +35,31 @@
 #' @section References:
 #'  Pinheiro RBP, Peralta G, Lewinsohn TM, Cagnolo L. 2026. The hypermodular structure of tripartite ecological networks. Proc. R. Soc. B 293 : 20261348. \doi{10.1098/rspb.2026.1348}
 #'
+#' @examples
+#' # loading bipartite networks
+#'bn_ab <- hypermodular::dataset_01_ab
+#'bn_bc <- hypermodular::dataset_01_bc
+#' # bipartite modularity (using bipartite package)
+#'MOD_ab <- bipartite::DIRT_LPA_wb_plus(bn_ab)
+#'MOD_bc <- bipartite::DIRT_LPA_wb_plus(bn_bc)
+#' # making trinet object
+#' trinet <-  make_trinet (bn_ab= bn_ab,
+#' bn_bc = bn_bc,
+#' mod_ab_a = MOD_ab$Col_labels,
+#' mod_ab_b = MOD_ab$Row_labels,
+#' mod_bc_b = MOD_bc$Row_labels,
+#' mod_bc_c = MOD_bc$Col_labels)
+#'\donttest{
+#' # running the hypermod algorithm to detect hypermodules
+#'hypermod_net <- hypermod (x= trinet)
+#'# tripartite plot
+#'tripartite_plot(x= hypermod_net,
+#'                binary = TRUE,
+#'                align_node_sets = TRUE, 
+#'                interface_order = "ab", 
+#'                equal_sp_width = TRUE, 
+#'                inter_sep_rect = .01,
+#'                text_size = .7)
+#'}
 "_PACKAGE"
 
