@@ -159,6 +159,10 @@ tripartite_plot <- function(x,
                                 order_col = ab$order_a,
                                 arg_name = "modified_lwd_ab")
   }
+  else {
+    warning("No scaling provided for `modified_lwd_ab`. Paths may overlap or obscure the plot. Plotting connections as is.",
+            call. = FALSE)
+  }
 
   if (!is.null(modified_lwd_bc)) {
     bn_bc <- .sort_modified_lwd(modified_lwd_bc,
@@ -167,6 +171,10 @@ tripartite_plot <- function(x,
                                 order_col = bc$order_b,
                                 transpose = TRUE,
                                 arg_name = "modified_lwd_bc")
+  }
+  else {
+    warning("No scaling provided for `modified_lwd_bc`. Paths may overlap or obscure the plot. Plotting connections as is.",
+            call. = FALSE)
   }
 
   # node set b - interface
